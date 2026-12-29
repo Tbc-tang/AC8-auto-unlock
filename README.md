@@ -1,3 +1,7 @@
+<!-- LANGUAGE-SWITCHER:START -->
+**简体中文** | [English](./README.en.md)
+<!-- LANGUAGE-SWITCHER:END -->
+
 # ACE COMBAT 8 自动解锁 ACE 难度脚本
 
 一个面向 Windows 的本地存档自动化工具，用于定位、校验、备份并解锁 ACE COMBAT 8 的 ACE 难度，然后重新计算游戏要求的 CRC-32。该工具验证的游戏版本为Ver.1.02.000。

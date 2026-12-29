@@ -1,8 +1,5 @@
 <!-- LANGUAGE-SWITCHER:START -->
-<p align="center">
-  <a href="./README.md">简体中文</a> |
-  <strong>English</strong>
-</p>
+[简体中文](./README.md) | **English**
 <!-- LANGUAGE-SWITCHER:END -->
 
 # ACE COMBAT 8 Auto Unlocker for ACE Difficulty
